@@ -924,7 +924,7 @@ body { background: var(--bg); color: var(--panel-fg); font-family: var(--font-ui
     lm.bindTooltip(ZONE[s].txt, { permanent: true, direction: ZONE[s].dir, offset: ZONE[s].dir === 'bottom' ? [0, ZONE[s].off] : [ZONE[s].dir === 'left' ? -ZONE[s].off : ZONE[s].off, 0], className: 'lbl zone-lbl rapid', opacity: 1 });
     lm.addTo(groups.rapid);
   });
-  // River mile markers, positions from the RiverMaps GPX; labels thin out as you zoom out
+  // River mile markers; labels thin out as you zoom out
   DATA.ticks.forEach(function (tk) {
     var n = tk.mile, cls = n % 10 === 0 ? 'm10' : n % 5 === 0 ? 'm5' : 'm1';
     var m = L.circleMarker([tk.lat, tk.lon], { pane: 'miles', radius: cls === 'm10' ? 3 : 2, color: '#fff', weight: 1, fillColor: '#4b5563', fillOpacity: 1, interactive: false, className: cls });
